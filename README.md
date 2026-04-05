@@ -1,15 +1,15 @@
 <h1 align="center">Hey there, I'm Leonardo! 👋</h1>
 
 <p align="center">
-  💻 Developer | 🎮 Game Jammer | 📖 Reader | 🎵 Listener | 🎞️ Watcher
+  💻 Developer | 🎮 Gamer | 📖 Reader | 🎵 Listener | 🎞️ Watcher
 </p>
 
 ---
 
 ## About 
 
-- Currently learning: Docker, DevOps with Azure, Arduino, Mobile Dev with React + TypeScript, and ASP.NET
-- I love technology and the things we can build with it.
+- Currently: A.I Scientist postgrad.
+- I love technology and art.
 - Always trying to be better.
 
 ---
