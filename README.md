@@ -49,6 +49,8 @@
 
 ## AI apps & side projects
 
+<p>All projects, with details: <a href="https://leobotelho.vercel.app/projects"><b>leobotelho.vercel.app/projects</b></a></p>
+
 <table>
   <tr><th>Project</th><th>What it does</th><th>Stack</th></tr>
   <tr><td><a href="https://github.com/Wanderluzter/neos"><b>neos</b></a></td><td>News pipeline: collects RSS feeds, an LLM classifies each story (summary, sentiment, verifiability) and a web dashboard shows it all.</td><td>Python · FastAPI · React · LLM</td></tr>
@@ -65,6 +67,7 @@
 ## Contact
 
 <p align="center">
+  <a href="https://leobotelho.vercel.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/leojos%C3%A9/">LinkedIn</a> ·
   <a href="mailto:leobotelho27@outlook.com">Email</a> ·
   <a href="https://wanderluzter.itch.io">Itch.io (game projects)</a>
