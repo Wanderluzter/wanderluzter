@@ -37,11 +37,13 @@
 
 ## Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Customer Voice Analytics (RAG)**](https://github.com/Wanderluzter/tech-challenge-4) | Managers ask questions in plain language and get answers grounded in ~99k real e-commerce customer reviews (Olist). | Python · LLM · RAG |
-| [**Predictive NPS**](https://github.com/Wanderluzter/techchallenge1) | Finds which operational factors (delivery delays, support contacts) drive customer satisfaction and predicts NPS before the survey. | Python · pandas · scikit-learn |
-| [**Literacy Data Pipeline**](https://github.com/Wanderluzter/techchallenge2) | Cloud pipeline design that combines INEP education data outcomes from the pipeline's analytical layer. *(in progress)* | Python · scikit-learn |
+<table>
+  <tr><th>Project</th><th>What it does</th><th>Stack</th></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/tech-challenge-4"><b>Customer Voice Analytics (RAG)</b></a></td><td>Managers ask questions in plain language and get answers grounded in ~99k real e-commerce customer reviews (Olist).</td><td>Python · LLM · RAG</td></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/techchallenge1"><b>Predictive NPS</b></a></td><td>Finds which operational factors (delivery delays, support contacts) drive customer satisfaction and predicts NPS before the survey.</td><td>Python · pandas · scikit-learn</td></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/techchallenge2"><b>Literacy Data Pipeline</b></a></td><td>Cloud pipeline design that combines INEP education data with territorial and socioeconomic sources into an analytical layer.</td><td>BigQuery · Cloud · Data modeling</td></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/tech-challenge-fase3"><b>Literacy Prediction</b></a></td><td>ML model that predicts literacy outcomes from the pipeline's analytical layer. <i>(in progress)</i></td><td>Python · scikit-learn</td></tr>
+</table>
 
 ---
 
@@ -54,26 +56,3 @@
 </p>
 
 <p align="center"><i>Open to Data Analyst / BI Analyst roles: remote or hybrid.</i></p>
-| Project | What it does | Stack |
-|---|---|---|
-| [**Customer Voice Analytics (RAG)**](https://github.com/Wanderluzter/tech-challenge-4) | Managers ask questions in plain language and get answers grounded in ~99k real e-commerce customer reviews (Olist). | Python · LLM · RAG |
-| [**Predictive NPS**](https://github.com/Wanderluzter/techchallenge1) | Finds which operational factors (delivery delays, support contacts) drive customer satisfaction and predicts NPS before the survey. | Python · pandas · scikit-learn |
-| [**Literacy Data Pipeline**](https://github.com/Wanderluzter/techchallenge2) | Cloud pipeline design that combines INEP education data with territorial and socioeconomic sources into an analytical layer. | BigQuery · Cloud · Data modeling |
-| [**Literacy Prediction**](https://github.com/Wanderluzter/tech-challenge-fase3) | ML model that predicts literacy outcomes from the pipeline's analytical layer. *(in progress)* | Python · scikit-learn |
-
----
-
-## Contact
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/leojos%C3%A9/">LinkedIn</a> ·
-  <a href="mailto:leobotelho27@outlook.com">Email</a> ·
-  <a href="https://wanderluzter.itch.io">Itch.io (game projects)</a>
-</p>
-
-<p align="center"><i>Open to Data Analyst / BI Analyst roles: remote or hybrid.</i></p>
-- Tech stack: cut to your data tools. C#, .NET, Java, TypeScript, React, Arduino, Docker and Azure are gone.
-- New "Featured projects" table, linking each Tech Challenge with a one-line description. This is what recruiters actually click.
-- Removed the streak stats card. That herokuapp service is often down and shows a broken image, and a streak counter doesn't help an
-2. The email is public in the Contact section. Remove that line if you don't want it on your profile.
-3. Your GitHub bio
