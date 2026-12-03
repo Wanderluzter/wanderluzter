@@ -47,6 +47,21 @@
 
 ---
 
+## AI apps & side projects
+
+<table>
+  <tr><th>Project</th><th>What it does</th><th>Stack</th></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/neos"><b>neos</b></a></td><td>News pipeline: collects RSS feeds, an LLM classifies each story (summary, sentiment, verifiability) and a web dashboard shows it all.</td><td>Python · FastAPI · React · LLM</td></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/prod-analyzer"><b>Prod. Analyzer</b></a></td><td>Researches a product on the web: prices across stores, official specs, review summary, side-by-side comparison and price alerts.</td><td>React · LLM with web search</td></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/eschool"><b>Eschool</b></a></td><td>Multidisciplinary learning platform with AI tutor agents, a glossary, learning paths, a world map and a periodic table.</td><td>JavaScript · LLM agents</td></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/home"><b>Hearth (Home)</b></a></td><td>Household manager: chores with effort balance, calendar, groceries, bills read from photos, smart devices and an AI butler that takes actions.</td><td>React · LLM tool use</td></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/pj-mud"><b>MUD (Ashwake)</b></a></td><td>Multiplayer text RPG engine: the engine owns the rules, the AI only narrates within what the game master allows.</td><td>Node.js · Express · LLM</td></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/persona"><b>Persona</b></a></td><td>Personal blog with a block-based post editor, filters, RSS and an admin studio.</td><td>Next.js · Prisma · NextAuth</td></tr>
+  <tr><td><a href="https://github.com/Wanderluzter/nihongo"><b>Nihongo</b></a></td><td>Desktop app to study Japanese based on Minna no Nihongo I.</td><td>Tauri · Rust · JavaScript</td></tr>
+</table>
+
+---
+
 ## Contact
 
 <p align="center">
